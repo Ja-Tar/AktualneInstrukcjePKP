@@ -41,40 +41,89 @@ def read_html(path: str) -> BeautifulSoup:
 # ==== MODELE ====
 
 class FileVersion:
+    # klucze znane skryptowi; wszystko inne z istniejącego JSON-a jest zachowywane w `extra`
+    KNOWN_KEYS = {"name", "number", "resource_url", "wcag", "found_date", "from_date", "to_date"}
+
     def __init__(self, name: str, number: str, resource_url: str | None, wcag: bool, from_date: date | None,
-                 to_date: date | None):
+                 to_date: date | None, found_date: date | None = None, extra: dict | None = None):
         self.name = name
         self.number = number
         self.resource_url = resource_url
         self.wcag = wcag
         self.from_date = from_date
         self.to_date = to_date
+        self.found_date = found_date  # kiedy skrypt po raz pierwszy zobaczył plik
+        self.extra = extra or {}
 
     def __repr__(self):
         return (f"FileVersion(name={self.name}, number={self.number}, wcag={self.wcag}, "
-                f"from_date={self.from_date}, to_date={self.to_date})")
+                f"from_date={self.from_date}, to_date={self.to_date}, found_date={self.found_date})")
 
     def to_json(self) -> dict:
-        return {
+        data = {
             "name": self.name,
             "number": self.number,
             "resource_url": self.resource_url,
             "wcag": self.wcag,
-            "from_date": self.from_date.isoformat() if self.from_date else None,
-            "to_date": self.to_date.isoformat() if self.to_date else None
         }
+        if self.found_date:  # tylko dla nowo znalezionych plików
+            data["found_date"] = self.found_date.isoformat()
+        data["from_date"] = self.from_date.isoformat() if self.from_date else None
+        data["to_date"] = self.to_date.isoformat() if self.to_date else None
+        return {**self.extra, **data}
+
+    @classmethod
+    def from_json(cls, data: dict) -> "FileVersion":
+        return cls(
+            name=data.get("name", ""),
+            number=data.get("number", ""),
+            resource_url=data.get("resource_url"),
+            wcag=bool(data.get("wcag", False)),
+            from_date=parse_iso_date(data.get("from_date")),
+            to_date=parse_iso_date(data.get("to_date")),
+            found_date=parse_iso_date(data.get("found_date")),
+            extra={k: v for k, v in data.items() if k not in cls.KNOWN_KEYS},
+        )
+
+    def update_from(self, new: "FileVersion") -> None:
+        """Aktualizuje dane z aktualnej strony. `found_date` zostaje; puste pola nie kasują starych wartości."""
+        self.name = new.name or self.name
+        self.number = new.number or self.number
+        self.resource_url = new.resource_url or self.resource_url
+        self.wcag = new.wcag
+        self.from_date = new.from_date or self.from_date
+        self.to_date = new.to_date or self.to_date
 
 
 class File:
-    def __init__(self, number: str, versions: list[FileVersion]):
+    def __init__(self, number: str, versions: list[FileVersion], extra: dict | None = None):
         self.number = number
         self.versions = versions
+        self.extra = extra or {}
 
     def to_json(self) -> dict:
         return {
+            **self.extra,
             "number": self.number,
             "versions": [version.to_json() for version in self.versions]
         }
+
+    @classmethod
+    def from_json(cls, data: dict) -> "File":
+        return cls(
+            number=data.get("number", ""),
+            versions=[FileVersion.from_json(v) for v in data.get("versions", [])],
+            extra={k: v for k, v in data.items() if k not in ("number", "versions")},
+        )
+
+
+def parse_iso_date(text: str | None) -> date | None:
+    if not text:
+        return None
+    try:
+        return date.fromisoformat(text)
+    except ValueError:
+        return None
 
 
 # ==== PARSOWANIE NOWEGO UKŁADU STRONY PLK ====
@@ -209,9 +258,80 @@ def process_html(soup: BeautifulSoup) -> list[File]:
     return [File(number, versions) for number, versions in groups.items()]
 
 
+def load_json(path: str) -> list[File]:
+    """Wczytuje wcześniej zapisane dane (brak pliku = pusta lista)."""
+    try:
+        with open(path, encoding="utf-8") as json_file:
+            return [File.from_json(item) for item in json.load(json_file)]
+    except FileNotFoundError:
+        return []
+
+
 def save_json(files: list[File], path: str):
     with open(path, "w", encoding="utf-8") as json_file:
         json.dump(files, json_file, ensure_ascii=False, indent=4)
+
+
+# ==== SCALANIE Z ZAPISANYMI DANYMI ====
+
+def _file_name(resource_url: str | None) -> str:
+    return (resource_url or "").rsplit("/", 1)[-1]
+
+
+def merge_versions(old: list[FileVersion], fetched: list[FileVersion], today: date | None) -> list[FileVersion]:
+    """
+    Aktualne wersje ze strony idą pierwsze (w kolejności ze strony), potem wersje, których już na stronie nie ma.
+    - ten sam `resource_url` -> aktualizacja istniejącego wpisu (zostaje `found_date`),
+    - ten sam plik pod inną ścieżką (strona zmieniła katalog) -> też aktualizacja, a nie nowy wpis,
+    - w przeciwnym razie nowy wpis z `found_date` = dziś (jeśli podano `today`).
+    Nic nie jest usuwane.
+    """
+    remaining = list(old)
+    matches: dict[int, FileVersion] = {}
+
+    for i, new in enumerate(fetched):  # 1) dokładny resource_url
+        match = next((v for v in remaining if v.resource_url == new.resource_url), None)
+        if match:
+            matches[i] = match
+            remaining.remove(match)
+
+    for i, new in enumerate(fetched):  # 2) ta sama nazwa pliku, zmieniony katalog
+        if i in matches or not _file_name(new.resource_url):
+            continue
+        match = next((v for v in remaining if _file_name(v.resource_url) == _file_name(new.resource_url)), None)
+        if match:
+            matches[i] = match
+            remaining.remove(match)
+
+    merged: list[FileVersion] = []
+    for i, new in enumerate(fetched):
+        if i in matches:
+            matches[i].update_from(new)
+            merged.append(matches[i])
+        else:
+            new.found_date = today
+            merged.append(new)
+
+    return merged + remaining
+
+
+def merge_files(old: list[File], fetched: list[File], today: date | None) -> list[File]:
+    """Zachowuje kolejność i zawartość starych instrukcji, nowe dopisuje na końcu."""
+    fetched_by_number = {f.number: f for f in fetched}
+    result: list[File] = []
+
+    for old_file in old:
+        new_file = fetched_by_number.pop(old_file.number, None)
+        if new_file:
+            old_file.versions = merge_versions(old_file.versions, new_file.versions, today)
+        result.append(old_file)
+
+    for new_file in fetched_by_number.values():  # instrukcje, których jeszcze nie było
+        for version in new_file.versions:
+            version.found_date = today
+        result.append(new_file)
+
+    return result
 
 
 PAGES = {
@@ -224,10 +344,18 @@ if __name__ == "__main__":
     parser.add_argument("--local", action="append", default=[], metavar="NAZWA=PLIK.htm",
                         help="użyj zapisanego pliku HTML zamiast pobierania (np. ruch-i-przewozy-kolejowe=ruch.htm)")
     parser.add_argument("--out", default="./web/configs", help="folder docelowy JSON")
+    parser.add_argument("--no-found-date", action="store_true",
+                        help="nie dodawaj found_date nowym plikom (np. przy pierwszym wypełnieniu pustych danych)")
     args = parser.parse_args()
     local = dict(item.split("=", 1) for item in args.local)
+    found_today = None if args.no_found_date else date.today()
 
     for page, url in PAGES.items():
         html_document = read_html(local[page]) if page in local else get_html(url)
-        files = process_html(html_document)
-        save_json(files, f"{args.out}/{page}.json")
+        fetched = process_html(html_document)
+        if not fetched:
+            # zmiana układu strony - nie nadpisuj niczego, tylko głośno zgłoś problem
+            raise SystemExit(f"Nie znaleziono żadnych instrukcji na stronie '{page}' - sprawdź parser.")
+
+        path = f"{args.out}/{page}.json"
+        save_json(merge_files(load_json(path), fetched, found_today), path)
