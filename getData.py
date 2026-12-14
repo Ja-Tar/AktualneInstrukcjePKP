@@ -241,7 +241,7 @@ def process_file_versions(versions: list[Tag], group_number: str = "") -> list[F
 
 def process_html(soup: BeautifulSoup) -> list[File]:
     """Zwraca instrukcje z wersjami (aktualne najpierw, potem archiwalne)."""
-    root = soup.select_one(".page-content") or soup
+    root = soup.select_one(".page-content")
     groups: dict[str, list[FileVersion]] = {}
 
     for upload in get_uploads(root):
@@ -335,8 +335,8 @@ def merge_files(old: list[File], fetched: list[File], today: date | None) -> lis
 
 
 PAGES = {
-    "ruch-i-przewozy-kolejowe": "https://www.plk-sa.pl/klienci-i-kontrahenci/akty-prawne-i-przepisy/instrukcje-pkp-polskich-linii-kolejowych-sa/ruch-i-przewozy-kolejowe",
-    "automatyka-i-telekomunikacja": "https://www.plk-sa.pl/klienci-i-kontrahenci/akty-prawne-i-przepisy/instrukcje-pkp-polskich-linii-kolejowych-sa/automatyka-i-telekomunikacja"
+    "ruch-i-przewozy-kolejowe": "https://www.plk-sa.pl/nasze-otoczenie/akty-prawne-i-przepisy/instrukcje-pkp-polskich-linii-kolejowych-sa/ruch-i-przewozy-kolejowe/",
+    "automatyka-i-telekomunikacja": "https://www.plk-sa.pl/nasze-otoczenie/akty-prawne-i-przepisy/instrukcje-pkp-polskich-linii-kolejowych-sa/automatyka-i-telekomunikacja"
 }
 
 if __name__ == "__main__":
