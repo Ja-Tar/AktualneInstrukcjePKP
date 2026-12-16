@@ -5,7 +5,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_obowiazuje_od_2026-01-17__uz_1041_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_obowiazuje_od_2026-01-17__uz_1041_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2026-01-17",
                 "to_date": null
@@ -13,7 +13,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_obowiazuje_od_2026-01-17__uz_1041_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_obowiazuje_od_2026-01-17__uz_1041_25_.pdf",
                 "wcag": false,
                 "from_date": "2026-01-17",
                 "to_date": null
@@ -21,7 +21,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/05_Instrukcja_Ie-1-od_2025-05-20_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/05_Instrukcja_Ie-1-od_2025-05-20_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-05-20",
                 "to_date": "2026-01-16"
@@ -29,7 +29,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/05_Instrukcja_Ie-1-od_2025-05-20.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/05_Instrukcja_Ie-1-od_2025-05-20.pdf",
                 "wcag": false,
                 "from_date": "2025-05-20",
                 "to_date": "2026-01-16"
@@ -37,7 +37,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_wersja_obowiazujaca_od_2025-03-22_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_wersja_obowiazujaca_od_2025-03-22_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-03-22",
                 "to_date": "2025-05-19"
@@ -45,7 +45,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_wersja_obowiazujaca_od_2025-03-22.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_wersja_obowiazujaca_od_2025-03-22.pdf",
                 "wcag": false,
                 "from_date": "2025-03-22",
                 "to_date": "2025-05-19"
@@ -53,7 +53,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_wersja_WCAG_obowiazuje_od_24.11.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_wersja_WCAG_obowiazuje_od_24.11.2024.pdf",
                 "wcag": true,
                 "from_date": "2024-11-24",
                 "to_date": "2025-03-21"
@@ -61,7 +61,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_wersja_jednolita_obowiazuje_od_24.11.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_wersja_jednolita_obowiazuje_od_24.11.2024.pdf",
                 "wcag": false,
                 "from_date": "2024-11-24",
                 "to_date": "2025-03-21"
@@ -69,7 +69,7 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_wersja_obowiazujaca_od_2024-10-14_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_wersja_obowiazujaca_od_2024-10-14_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2024-10-14",
                 "to_date": "2024-11-23"
@@ -77,10 +77,42 @@
             {
                 "name": "Instrukcja sygnalizacji",
                 "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1_wersja_obowiazujaca_od_2024-10-14.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1_wersja_obowiazujaca_od_2024-10-14.pdf",
                 "wcag": false,
                 "from_date": "2024-10-14",
                 "to_date": "2024-11-23"
+            },
+            {
+                "name": "Instrukcja sygnalizacji",
+                "number": "Ie-1",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1__E-1__2020_WCAG_.pdf",
+                "wcag": true,
+                "from_date": "2020-06-05",
+                "to_date": "2024-10-13"
+            },
+            {
+                "name": "Instrukcja sygnalizacji",
+                "number": "Ie-1",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie_1_-_obowiazuje_od_05.06.2020.pdf",
+                "wcag": false,
+                "from_date": "2020-06-05",
+                "to_date": "2024-10-13"
+            },
+            {
+                "name": "Instrukcja sygnalizacji",
+                "number": "Ie-1",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie-1__E-1__wybrane_wskazniki_WCAG.pdf",
+                "wcag": true,
+                "from_date": "2020-04-23",
+                "to_date": null
+            },
+            {
+                "name": "Instrukcja sygnalizacji",
+                "number": "Ie-1",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-1/Ie_1_2016.pdf",
+                "wcag": false,
+                "from_date": null,
+                "to_date": null
             },
             {
                 "name": "Instrukcja sygnalizacji",
@@ -89,30 +121,6 @@
                 "wcag": true,
                 "from_date": "2020-06-05",
                 "to_date": "2024-10-13"
-            },
-            {
-                "name": "Instrukcja sygnalizacji",
-                "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_1_-_obowiazuje_od_05.06.2020.pdf",
-                "wcag": false,
-                "from_date": "2020-06-05",
-                "to_date": "2024-10-13"
-            },
-            {
-                "name": "Instrukcja sygnalizacji",
-                "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-1__E-1__wybrane_wskazniki_WCAG.pdf",
-                "wcag": true,
-                "from_date": "2020-04-23",
-                "to_date": null
-            },
-            {
-                "name": "Instrukcja sygnalizacji",
-                "number": "Ie-1",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_1_2016.pdf",
-                "wcag": false,
-                "from_date": null,
-                "to_date": null
             }
         ]
     },
@@ -122,7 +130,7 @@
             {
                 "name": "Instrukcja o telefonicznej przewodowej łączności ruchowej",
                 "number": "Ie-2",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-2_lacznosc_ruchowa_UCHWALONA_26.08.25_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-2/Wytyczne_Ie-2_lacznosc_ruchowa_UCHWALONA_26.08.25_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-08-27",
                 "to_date": null
@@ -130,7 +138,7 @@
             {
                 "name": "Instrukcja o telefonicznej przewodowej łączności ruchowej",
                 "number": "Ie-2",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-2_lacznosc_ruchowa_UCHWALONA_26.08.25.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-2/Wytyczne_Ie-2_lacznosc_ruchowa_UCHWALONA_26.08.25.pdf",
                 "wcag": false,
                 "from_date": "2025-08-27",
                 "to_date": null
@@ -138,7 +146,7 @@
             {
                 "name": "Instrukcja o telefonicznej przewodowej łączności ruchowej",
                 "number": "Ie-2",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/INSTRUKCJA_o_telefonicznej_przewodowej_lacznosci_ruchowej_Ie-2__E-3_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-2/INSTRUKCJA_o_telefonicznej_przewodowej_lacznosci_ruchowej_Ie-2__E-3_.pdf",
                 "wcag": true,
                 "from_date": null,
                 "to_date": "2025-08-26"
@@ -151,7 +159,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne urządzeń do wykrywania stanów awaryjnych taboru",
                 "number": "Ie-3",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-3_obowiazuje_od_2026-01-17__uz_1040_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-3/Ie-3_obowiazuje_od_2026-01-17__uz_1040_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2026-01-17",
                 "to_date": null
@@ -159,7 +167,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne urządzeń do wykrywania stanów awaryjnych taboru",
                 "number": "Ie-3",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-3_obowiazuje_od_2026-01-17__uz_1040_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-3/Ie-3_obowiazuje_od_2026-01-17__uz_1040_25_.pdf",
                 "wcag": false,
                 "from_date": "2026-01-17",
                 "to_date": null
@@ -167,7 +175,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne urządzeń do wykrywania stanów awaryjnych taboru",
                 "number": "Ie-3",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-3_wersja_jednolita_od_13.06.2024_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-3/Wytyczne_Ie-3_wersja_jednolita_od_13.06.2024_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2024-06-13",
                 "to_date": "2026-01-16"
@@ -175,7 +183,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne urządzeń do wykrywania stanów awaryjnych taboru",
                 "number": "Ie-3",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-3_wersja_jednolita_od_13.06.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-3/Wytyczne_Ie-3_wersja_jednolita_od_13.06.2024.pdf",
                 "wcag": false,
                 "from_date": "2024-06-13",
                 "to_date": "2026-01-16"
@@ -183,7 +191,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne urządzeń do wykrywania stanów awaryjnych taboru",
                 "number": "Ie-3",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-3_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-3/Ie-3_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2019-05-01",
                 "to_date": "2024-06-12"
@@ -191,7 +199,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne urządzeń do wykrywania stanów awaryjnych taboru",
                 "number": "Ie-3",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-3_Wytyczne_-_wchodza_w_zycie_od_1_maja_2019_r..pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-3/Ie-3_Wytyczne_-_wchodza_w_zycie_od_1_maja_2019_r..pdf",
                 "wcag": false,
                 "from_date": "2019-05-01",
                 "to_date": "2024-06-12"
@@ -204,7 +212,7 @@
             {
                 "name": "Wytyczne techniczne budowy urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-4",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-4_obowiazuje_od_2025-11-05__uz_903_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-4/Ie-4_obowiazuje_od_2025-11-05__uz_903_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-11-05",
                 "to_date": null
@@ -212,7 +220,7 @@
             {
                 "name": "Wytyczne techniczne budowy urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-4",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-4_obowiazuje_od_2025-11-05__uz_903_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-4/Ie-4_obowiazuje_od_2025-11-05__uz_903_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-11-05",
                 "to_date": null
@@ -220,7 +228,7 @@
             {
                 "name": "Wytyczne techniczne budowy urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-4",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-4__WTB-E10__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-4/Ie-4__WTB-E10__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2020-01-01",
                 "to_date": "2025-11-04"
@@ -228,7 +236,7 @@
             {
                 "name": "Wytyczne techniczne budowy urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-4",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_4_2019_p.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-4/Ie_4_2019_p.pdf",
                 "wcag": false,
                 "from_date": "2020-01-01",
                 "to_date": "2025-11-04"
@@ -241,7 +249,7 @@
             {
                 "name": "Instrukcja o zasadach eksploatacji i prowadzenia robót w urządzeniach sterowania ruchem kolejowym",
                 "number": "Ie-5",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/WCAG_Ie-5__E-11_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-5/WCAG_Ie-5__E-11_.pdf",
                 "wcag": true,
                 "from_date": null,
                 "to_date": null
@@ -254,7 +262,7 @@
             {
                 "name": "Wytyczne odbioru technicznego oraz przekazywania do eksploatacji urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-6",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-6_uz_1078_24_obowiazuje_od_2024-11-21_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-6/Ie-6_uz_1078_24_obowiazuje_od_2024-11-21_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2024-11-21",
                 "to_date": null
@@ -262,7 +270,7 @@
             {
                 "name": "Wytyczne odbioru technicznego oraz przekazywania do eksploatacji urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-6",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-6_uz_1078_24_obowiazuje_od_2024-11-21.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-6/Ie-6_uz_1078_24_obowiazuje_od_2024-11-21.pdf",
                 "wcag": false,
                 "from_date": "2024-11-21",
                 "to_date": null
@@ -270,7 +278,7 @@
             {
                 "name": "Wytyczne odbioru technicznego oraz przekazywania do eksploatacji urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-6",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-6__WOT-E12__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-6/Ie-6__WOT-E12__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2020-07-21",
                 "to_date": "2024-11-20"
@@ -278,7 +286,7 @@
             {
                 "name": "Wytyczne odbioru technicznego oraz przekazywania do eksploatacji urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-6",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-6__WOT-E12__-_obowiazuje_od_2020.07.21.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-6/Ie-6__WOT-E12__-_obowiazuje_od_2020.07.21.pdf",
                 "wcag": false,
                 "from_date": "2020-07-21",
                 "to_date": "2024-11-20"
@@ -291,23 +299,23 @@
             {
                 "name": "Instrukcja diagnostyki technicznej i kontroli okresowych urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-7",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-7_obowiazuje_od_2026.04.07__uz_281_26_.pdf",
-                "wcag": false,
-                "from_date": null,
-                "to_date": null
-            },
-            {
-                "name": "Instrukcja diagnostyki technicznej i kontroli okresowych urządzeń sterowania ruchem kolejowym",
-                "number": "Ie-7",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-7_obowiazuje_od_2026.04.07__uz_281_26__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-7/Ie-7_obowiazuje_od_2026.04.07__uz_281_26__WCAG.pdf",
                 "wcag": true,
-                "from_date": null,
+                "from_date": "2026-04-07",
                 "to_date": null
             },
             {
                 "name": "Instrukcja diagnostyki technicznej i kontroli okresowych urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-7",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-7_Instrukcja_diagnostyki_technicznej_i_kontroli_okresowych_urzadzen_sterow....pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-7/Ie-7_obowiazuje_od_2026.04.07__uz_281_26_.pdf",
+                "wcag": false,
+                "from_date": "2026-04-07",
+                "to_date": null
+            },
+            {
+                "name": "Instrukcja diagnostyki technicznej i kontroli okresowych urządzeń sterowania ruchem kolejowym",
+                "number": "Ie-7",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-7/Ie-7_Instrukcja_diagnostyki_technicznej_i_kontroli_okresowych_urzadzen_sterow....pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2026-04-06"
@@ -320,7 +328,7 @@
             {
                 "name": "Instrukcja o zasadach budowy i utrzymania mechanicznych urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-11",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-11__E-20__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-11/Ie-11__E-20__WCAG.pdf",
                 "wcag": true,
                 "from_date": null,
                 "to_date": null
@@ -333,7 +341,7 @@
             {
                 "name": "Instrukcja konserwacji, przeglądów oraz napraw bieżących urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-12",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Instrukcja_Ie-12.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-12/Instrukcja_Ie-12.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -346,7 +354,7 @@
             {
                 "name": "Instrukcja o zasadach wykonywania obsługi technicznej urządzeń telekomunikacji kolejowej oraz urządzeń GSM-R",
                 "number": "Ie-13",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Instrukcja_Ie-13_obowiazuje_od_2026-05-20__uz_381_2026__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-13/Instrukcja_Ie-13_obowiazuje_od_2026-05-20__uz_381_2026__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2026-05-20",
                 "to_date": null
@@ -354,7 +362,7 @@
             {
                 "name": "Instrukcja o zasadach wykonywania obsługi technicznej urządzeń telekomunikacji kolejowej oraz urządzeń GSM-R",
                 "number": "Ie-13",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Instrukcja_Ie-13_obowiazuje_od_2026-05-20__uz_381_2026_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-13/Instrukcja_Ie-13_obowiazuje_od_2026-05-20__uz_381_2026_.pdf",
                 "wcag": false,
                 "from_date": "2026-05-20",
                 "to_date": null
@@ -362,7 +370,7 @@
             {
                 "name": "Instrukcja o zasadach wykonywania obsługi technicznej urządzeń telekomunikacji kolejowej oraz urządzeń GSM-R",
                 "number": "Ie-13",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/02._Ie-13_2025_WCAG_od_22.05.2025.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-13/02._Ie-13_2025_WCAG_od_22.05.2025.pdf",
                 "wcag": true,
                 "from_date": "2025-05-22",
                 "to_date": "2026-05-19"
@@ -370,7 +378,7 @@
             {
                 "name": "Instrukcja o zasadach wykonywania obsługi technicznej urządzeń telekomunikacji kolejowej oraz urządzeń GSM-R",
                 "number": "Ie-13",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/02._Ie-13_2025_od_22.05.2025.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-13/02._Ie-13_2025_od_22.05.2025.pdf",
                 "wcag": false,
                 "from_date": "2025-05-22",
                 "to_date": "2026-05-19"
@@ -378,7 +386,7 @@
             {
                 "name": "Instrukcja o zasadach wykonywania obsługi technicznej urządzeń telekomunikacji kolejowej",
                 "number": "Ie-13",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-13.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-13/Ie-13.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-05-21"
@@ -391,7 +399,7 @@
             {
                 "name": "Instrukcja o organizacji i użytkowaniu sieci radiotelefonicznych",
                 "number": "Ie-14",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Podglad/Ie/Ie-14.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-14/Ie-14.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -404,7 +412,7 @@
             {
                 "name": "Instrukcja o organizacji i użytkowaniu sieci GSM-R",
                 "number": "Ie-16",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-16_obowiazuje_od_2025-12-14__uz_993_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-16/Ie-16_obowiazuje_od_2025-12-14__uz_993_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-12-14",
                 "to_date": null
@@ -412,7 +420,7 @@
             {
                 "name": "Instrukcja o organizacji i użytkowaniu sieci GSM-R",
                 "number": "Ie-16",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-16_obowiazuje_od_2025-12-14__uz_993_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-16/Ie-16_obowiazuje_od_2025-12-14__uz_993_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-12-14",
                 "to_date": null
@@ -420,7 +428,7 @@
             {
                 "name": "Instrukcja o organizacji i użytkowaniu sieci GSM-R",
                 "number": "Ie-16",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Instrukcja_Ie-16_obowiazuje_od_18.05.25__uz_306_2025__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-16/Instrukcja_Ie-16_obowiazuje_od_18.05.25__uz_306_2025__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-05-18",
                 "to_date": "2025-12-13"
@@ -428,7 +436,7 @@
             {
                 "name": "Instrukcja o organizacji i użytkowaniu sieci GSM-R",
                 "number": "Ie-16",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-16_obowiazuje_od_2025-05-18__uz_306_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-16/Ie-16_obowiazuje_od_2025-05-18__uz_306_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-05-18",
                 "to_date": "2025-12-13"
@@ -441,7 +449,7 @@
             {
                 "name": "Instrukcja obsługi komputerowych urządzeń sterowania ruchem kolejowym w PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-20",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-20_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-20/Ie-20_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2020-03-04",
                 "to_date": null
@@ -449,7 +457,7 @@
             {
                 "name": "Instrukcja obsługi komputerowych urządzeń sterowania ruchem kolejowym w PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-20",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-20.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-20/Ie-20.pdf",
                 "wcag": false,
                 "from_date": "2020-03-04",
                 "to_date": null
@@ -462,7 +470,7 @@
             {
                 "name": "Wytyczne sporządzenia stanowiskowych instrukcji obsługi komputerowych urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-20a",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-20a_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-20a/Ie-20a_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2020-04-04",
                 "to_date": null
@@ -470,7 +478,7 @@
             {
                 "name": "Wytyczne sporządzenia stanowiskowych instrukcji obsługi komputerowych urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-20a",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-20a.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-20a/Ie-20a.pdf",
                 "wcag": false,
                 "from_date": "2020-04-04",
                 "to_date": null
@@ -483,7 +491,7 @@
             {
                 "name": "Wytyczne instalacji i eksploatacji cyfrowych rejestratorów rozmów telefonicznych",
                 "number": "Ie-21",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-21_obowiazuje_od_2025-07-31__uz_611_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-21/Ie-21_obowiazuje_od_2025-07-31__uz_611_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -491,7 +499,7 @@
             {
                 "name": "Wytyczne instalacji i eksploatacji cyfrowych rejestratorów rozmów telefonicznych",
                 "number": "Ie-21",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-21_obowiazuje_od_2025-07-31__uz_611_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-21/Ie-21_obowiazuje_od_2025-07-31__uz_611_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -499,7 +507,7 @@
             {
                 "name": "Wytyczne instalacji i eksploatacji cyfrowych rejestratorów rozmów telefonicznych w PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-21",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Podglad/Ie/Wytyczne_instalacji_i_eksploatacji_cyfrowych_rejestratorow_rozmow_telefonicznych_w_PKP_Polskie_Linie_Kolejowe_S.A._Ie-21.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-21/Wytyczne_instalacji_i_eksploatacji_cyfrowych_rejestratorow_rozmow_telefonicznych_w_PKP_Polskie_Linie_Kolejowe_S.A._Ie-21.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-07-30"
@@ -512,7 +520,7 @@
             {
                 "name": "Instrukcja obsługi tymczasowych ograniczeń prędkości (TSR) w systemie ETCS",
                 "number": "Ie-30",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-30_2025_WCAG__obowiazuje_od_31.07.2025_r._.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-30/Ie-30_2025_WCAG__obowiazuje_od_31.07.2025_r._.pdf",
                 "wcag": true,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -520,7 +528,7 @@
             {
                 "name": "Instrukcja obsługi tymczasowych ograniczeń prędkości (TSR) w systemie ETCS",
                 "number": "Ie-30",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-30_2025__obowiazuje_od_31.07.2025_r._.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-30/Ie-30_2025__obowiazuje_od_31.07.2025_r._.pdf",
                 "wcag": false,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -528,7 +536,7 @@
             {
                 "name": "Instrukcja obsługi tymczasowych ograniczeń prędkości (TSR) w systemie ERTMS/ETCS",
                 "number": "Ie-30",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-30.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-30/Ie-30.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-07-30"
@@ -541,7 +549,7 @@
             {
                 "name": "Wytyczne sporządzania regulaminów obsługi terminala urządzeń do wykrywania stanów awaryjnych w taborze podczas jazdy",
                 "number": "Ie-31",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-31_obowiazuja_od_2026-01-09__uz_7_26__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-31/Wytyczne_Ie-31_obowiazuja_od_2026-01-09__uz_7_26__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2026-01-09",
                 "to_date": null
@@ -549,7 +557,7 @@
             {
                 "name": "Wytyczne sporządzania regulaminów obsługi terminala urządzeń do wykrywania stanów awaryjnych w taborze podczas jazdy",
                 "number": "Ie-31",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-31_obowiazuja_od_2026-01-09__uz_7_26_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-31/Wytyczne_Ie-31_obowiazuja_od_2026-01-09__uz_7_26_.pdf",
                 "wcag": false,
                 "from_date": "2026-01-09",
                 "to_date": null
@@ -557,7 +565,7 @@
             {
                 "name": "Wytyczne sporządzania regulaminów obsługi terminala urządzeń do wykrywania stanów awaryjnych w taborze podczas jazdy",
                 "number": "Ie-31",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-31_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-31/Ie-31_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2020-05-03",
                 "to_date": "2026-01-08"
@@ -565,7 +573,7 @@
             {
                 "name": "Wytyczne sporządzania regulaminów obsługi terminala urządzeń do wykrywania stanów awaryjnych w taborze podczas jazdy",
                 "number": "Ie-31",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Instrukcja_Ie_31_2020.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-31/Instrukcja_Ie_31_2020.pdf",
                 "wcag": false,
                 "from_date": "2020-05-03",
                 "to_date": "2026-01-08"
@@ -578,7 +586,7 @@
             {
                 "name": "Tymczasowa instrukcja obsługi scentralizowanych urządzeń systemu ERTMS/ETCS poziom 2",
                 "number": "Ie-32",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-32.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-32/Ie-32.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -591,7 +599,7 @@
             {
                 "name": "Wytyczne do projektowania systemu łączności awaryjnej dla służb ratunkowych w tunelach kolejowych",
                 "number": "Ie-33",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-33_obowiazuja_od_16-05-2025__uz_370_2025__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-33/Wytyczne_Ie-33_obowiazuja_od_16-05-2025__uz_370_2025__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-05-16",
                 "to_date": null
@@ -599,7 +607,7 @@
             {
                 "name": "Wytyczne do projektowania systemu łączności awaryjnej dla służb ratunkowych w tunelach kolejowych",
                 "number": "Ie-33",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/01_Wytyczne_Ie-33-od_16.05.2025.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-33/01_Wytyczne_Ie-33-od_16.05.2025.pdf",
                 "wcag": false,
                 "from_date": "2025-05-16",
                 "to_date": null
@@ -612,7 +620,7 @@
             {
                 "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
                 "number": "Ie-50",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-50z1.3_obowiazuje_od_2025-08-13__uz_659_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-50_z1.3/Ie-50z1.3_obowiazuje_od_2025-08-13__uz_659_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-08-13",
                 "to_date": null
@@ -620,10 +628,42 @@
             {
                 "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
                 "number": "Ie-50",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-50z1.3_obowiazuje_od_2025-08-13__uz_659_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-50_z1.3/Ie-50z1.3_obowiazuje_od_2025-08-13__uz_659_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-08-13",
                 "to_date": null
+            },
+            {
+                "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
+                "number": "Ie-50",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-50_z1.3/Ie_50z1.3_2022_WCAG.pdf",
+                "wcag": true,
+                "from_date": "2022-09-13",
+                "to_date": "2025-08-12"
+            },
+            {
+                "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
+                "number": "Ie-50",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-50_z1.3/Ie_50z1.3_2022.pdf",
+                "wcag": false,
+                "from_date": "2022-09-13",
+                "to_date": "2025-08-12"
+            },
+            {
+                "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
+                "number": "Ie-50",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-50_z1.3/Ie_50z1.3_2021_WCAG_12.2021.pdf",
+                "wcag": true,
+                "from_date": "2021-12-13",
+                "to_date": "2022-09-12"
+            },
+            {
+                "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
+                "number": "Ie-50",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-50_z1.3/Ie_50z1.3_2021_12.2021.pdf",
+                "wcag": false,
+                "from_date": "2021-12-13",
+                "to_date": "2022-09-12"
             },
             {
                 "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
@@ -632,30 +672,6 @@
                 "wcag": true,
                 "from_date": "2022-09-13",
                 "to_date": "2025-08-12"
-            },
-            {
-                "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
-                "number": "Ie-50",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_50z1.3_2022.pdf",
-                "wcag": false,
-                "from_date": "2022-09-13",
-                "to_date": "2025-08-12"
-            },
-            {
-                "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
-                "number": "Ie-50",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_50z1.3_2021_WCAG_12.2021.pdf",
-                "wcag": true,
-                "from_date": "2021-12-13",
-                "to_date": "2022-09-12"
-            },
-            {
-                "name": "Standard oznaczeń elementów sieci transmisyjnej oraz sieci GSM-R",
-                "number": "Ie-50",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_50z1.3_2021_12.2021.pdf",
-                "wcag": false,
-                "from_date": "2021-12-13",
-                "to_date": "2022-09-12"
             }
         ]
     },
@@ -664,32 +680,32 @@
         "versions": [
             {
                 "name": "Warunki bezpiecznej instalacji i eksploatacji urządzeń sterowania ruchem kolejowym",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-100a_obowiazuje_od_2025-08-25__uz_681_25__WCAG.pdf",
+                "number": "Ie-100a",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-100a/Ie-100a_obowiazuje_od_2025-08-25__uz_681_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-08-25",
                 "to_date": null
             },
             {
                 "name": "Warunki bezpiecznej instalacji i eksploatacji urządzeń sterowania ruchem kolejowym",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-100a_obowiazuje_od_2025-08-25__uz_681_25_.pdf",
+                "number": "Ie-100a",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-100a/Ie-100a_obowiazuje_od_2025-08-25__uz_681_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-08-25",
                 "to_date": null
             },
             {
                 "name": "Warunki bezpiecznej instalacji i eksploatacji urządzeń sterowania ruchem kolejowym na liniach kolejowych zarządzanych przez PKP Polskie Linie Kolejowe S.A.",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/07_Instrukcja_Ie-100a-od_2025.05.16_WCAG.pdf",
+                "number": "Ie-100a",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-100a/07_Instrukcja_Ie-100a-od_2025.05.16_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-05-16",
                 "to_date": "2025-08-24"
             },
             {
                 "name": "Warunki bezpiecznej instalacji i eksploatacji urządzeń sterowania ruchem kolejowym na liniach kolejowych zarządzanych przez PKP Polskie Linie Kolejowe S.A.",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/07_Instrukcja_Ie-100a-od_2025.05.16.pdf",
+                "number": "Ie-100a",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-100a/07_Instrukcja_Ie-100a-od_2025.05.16.pdf",
                 "wcag": false,
                 "from_date": "2025-05-16",
                 "to_date": "2025-08-24"
@@ -702,7 +718,7 @@
             {
                 "name": "Wymagania techniczno-eksploatacyjne dla radiotelefonu stacjonarnego/przewoźnego dla sieci radiotelefonicznych bez selektywnego wywołania grupowego",
                 "number": "Ie-101",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Podglad/Ie/Ie-101.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-101/Ie-101.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-09-04"
@@ -715,7 +731,7 @@
             {
                 "name": "Wymagania techniczne dla wskaźników i tablic sygnałowych",
                 "number": "Ie-102",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/06_Instrukcja_Ie-102-od_2025-05-20_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-102/06_Instrukcja_Ie-102-od_2025-05-20_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-05-20",
                 "to_date": null
@@ -723,7 +739,7 @@
             {
                 "name": "Wymagania techniczne dla wskaźników i tablic sygnałowych",
                 "number": "Ie-102",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/06_Instrukcja_Ie-102-od_2025-05-20.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-102/06_Instrukcja_Ie-102-od_2025-05-20.pdf",
                 "wcag": false,
                 "from_date": "2025-05-20",
                 "to_date": null
@@ -731,7 +747,7 @@
             {
                 "name": "Wymagania techniczne dla wskaźników i tablic sygnałowych",
                 "number": "Ie-102",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-102_uz_1058_24_WCAG__-_obowiazuje_od_14.11.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-102/Ie-102_uz_1058_24_WCAG__-_obowiazuje_od_14.11.2024.pdf",
                 "wcag": true,
                 "from_date": "2024-11-14",
                 "to_date": "2025-05-19"
@@ -739,7 +755,7 @@
             {
                 "name": "Wymagania techniczne dla wskaźników i tablic sygnałowych",
                 "number": "Ie-102",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-102_uz_1058_24__-_obowiazuje_od_14.11.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-102/Ie-102_uz_1058_24__-_obowiazuje_od_14.11.2024.pdf",
                 "wcag": false,
                 "from_date": "2024-11-14",
                 "to_date": "2025-05-19"
@@ -747,7 +763,7 @@
             {
                 "name": "Wymagania techniczne dla wskaźników i tablic sygnałowych",
                 "number": "Ie-102",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-102_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-102/Ie-102_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2020-04-23",
                 "to_date": "2024-11-13"
@@ -755,7 +771,7 @@
             {
                 "name": "Wymagania techniczne dla wskaźników i tablic sygnałowych",
                 "number": "Ie-102",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-102_od_23.04.2020_poprawiona.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-102/Ie-102_od_23.04.2020_poprawiona.pdf",
                 "wcag": false,
                 "from_date": "2020-04-23",
                 "to_date": "2024-11-13"
@@ -763,7 +779,7 @@
             {
                 "name": "Wymagania techniczne dla wskaźników i tablic sygnałowych",
                 "number": "Ie-102",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-102.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-102/Ie-102.zip",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -776,7 +792,7 @@
             {
                 "name": "Warunki techniczne odbioru dla żarówek sygnałowych kolejowych",
                 "number": "Ie-103",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-103_obowiazuje_od_2025-08-07__uz_633_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-103/Ie-103_obowiazuje_od_2025-08-07__uz_633_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-08-07",
                 "to_date": null
@@ -784,7 +800,7 @@
             {
                 "name": "Warunki techniczne odbioru dla żarówek sygnałowych kolejowych",
                 "number": "Ie-103",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-103_obowiazuje_od_2025-08-07__uz_633_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-103/Ie-103_obowiazuje_od_2025-08-07__uz_633_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-08-07",
                 "to_date": null
@@ -797,7 +813,7 @@
             {
                 "name": "Wytyczne w zakresie zobrazowania, wprowadzania poleceń oraz rejestracji zdarzeń dla komputerowych stanowisk obsługi urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-104",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-104_obowiazuje_od_2025-10-02__uz_810_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-104/Ie-104_obowiazuje_od_2025-10-02__uz_810_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-10-02",
                 "to_date": "2028-02-19"
@@ -805,7 +821,7 @@
             {
                 "name": "Wytyczne w zakresie zobrazowania, wprowadzania poleceń oraz rejestracji zdarzeń dla komputerowych stanowisk obsługi urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-104",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-104_obowiazuje_od_2025-10-02__uz_810_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-104/Ie-104_obowiazuje_od_2025-10-02__uz_810_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-10-02",
                 "to_date": "2028-02-19"
@@ -813,7 +829,7 @@
             {
                 "name": "Wytyczne w zakresie zobrazowania, wprowadzania poleceń oraz rejestracji zdarzeń dla komputerowych stanowisk obsługi urządzeń sterowania ruchem kolejowym",
                 "number": "Ie-104",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-104_2012_p.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-104/Ie-104_2012_p.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-10-01"
@@ -825,16 +841,16 @@
         "versions": [
             {
                 "name": "Wytyczne w zakresie zobrazowania, wprowadzania poleceń oraz rejestracji zdarzeń dla komputerowych stanowisk obsługi urządzeń sterowania ruchem kolejowym",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-104.1_2025_WCAG.pdf",
+                "number": "Ie-104.1",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-104.1/Ie-104.1_2025_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-02-19",
                 "to_date": null
             },
             {
                 "name": "Wytyczne w zakresie zobrazowania, wprowadzania poleceń oraz rejestracji zdarzeń dla komputerowych stanowisk obsługi urządzeń sterowania ruchem kolejowym",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-104.1_2025.pdf",
+                "number": "Ie-104.1",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-104.1/Ie-104.1_2025.pdf",
                 "wcag": false,
                 "from_date": "2025-02-19",
                 "to_date": null
@@ -846,16 +862,16 @@
         "versions": [
             {
                 "name": "Wytyczne w zakresie zobrazowania, wprowadzania poleceń oraz rejestracji zdarzeń dla komputerowych stanowisk obsługi urządzeń sterowania ruchem kolejowym z wykorzystaniem systemu ETCS poziom 2",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-104.2_WCAG.pdf",
+                "number": "Ie-104.2",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-104.2/Ie-104.2_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-03-27",
                 "to_date": null
             },
             {
                 "name": "Wytyczne w zakresie zobrazowania, wprowadzania poleceń oraz rejestracji zdarzeń dla komputerowych stanowisk obsługi urządzeń sterowania ruchem kolejowym z wykorzystaniem systemu ETCS poziom 2",
-                "number": "",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-104.2_-_tekst_jednolity.pdf",
+                "number": "Ie-104.2",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-104.2/Ie-104.2_-_tekst_jednolity.pdf",
                 "wcag": false,
                 "from_date": "2025-03-27",
                 "to_date": null
@@ -868,7 +884,7 @@
             {
                 "name": "Wymagania techniczno-eksploatacyjne dla radiotelefonu stacjonarnego/przewoźnego dla sieci radiotelefonicznych z selektywnym wywołaniem grupowym",
                 "number": "Ie-105",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-105_obowiazuje_od_2025-09-03__uz_712_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-105/Ie-105_obowiazuje_od_2025-09-03__uz_712_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-09-03",
                 "to_date": null
@@ -876,7 +892,7 @@
             {
                 "name": "Wymagania techniczno-eksploatacyjne dla radiotelefonu stacjonarnego/przewoźnego dla sieci radiotelefonicznych z selektywnym wywołaniem grupowym",
                 "number": "Ie-105",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-105_obowiazuje_od_2025-09-03__uz_712_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-105/Ie-105_obowiazuje_od_2025-09-03__uz_712_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-09-03",
                 "to_date": null
@@ -884,7 +900,7 @@
             {
                 "name": "Wymagania techniczno-eksploatacyjne dla radiotelefonu stacjonarnego/przewoźnego dla sieci radiotelefonicznych z selektywnym wywołaniem grupowym",
                 "number": "Ie-105",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-105_04-2018.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-105/Ie-105_04-2018.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-09-02"
@@ -897,7 +913,7 @@
             {
                 "name": "Wytyczne dla projektowania i budowy linii optotelekomunikacyjnych",
                 "number": "Ie-108",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-108_obowiazuje_od_2025-08-27__uz_699_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-108/Ie-108_obowiazuje_od_2025-08-27__uz_699_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-08-27",
                 "to_date": null
@@ -905,7 +921,7 @@
             {
                 "name": "Wytyczne dla projektowania i budowy linii optotelekomunikacyjnych",
                 "number": "Ie-108",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-108_obowiazuje_od_2025-08-27__uz_699_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-108/Ie-108_obowiazuje_od_2025-08-27__uz_699_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-08-27",
                 "to_date": null
@@ -913,7 +929,7 @@
             {
                 "name": "Wytyczne dla projektowania i budowy linii optotelekomunikacyjnych",
                 "number": "Ie-108",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-108_2023_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-108/Ie-108_2023_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2023-03-02",
                 "to_date": "2025-08-26"
@@ -921,7 +937,7 @@
             {
                 "name": "Wytyczne dla projektowania i budowy linii optotelekomunikacyjnych",
                 "number": "Ie-108",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-108_2023.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-108/Ie-108_2023.pdf",
                 "wcag": false,
                 "from_date": "2023-03-02",
                 "to_date": "2025-08-26"
@@ -929,7 +945,7 @@
             {
                 "name": "Wytyczne dla projektowania i budowy linii optotelekomunikacyjnych",
                 "number": "Ie-108",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_108_2021_WCAG_12.2021.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-108/Ie_108_2021_WCAG_12.2021.pdf",
                 "wcag": true,
                 "from_date": "2021-12-13",
                 "to_date": "2023-03-01"
@@ -937,7 +953,7 @@
             {
                 "name": "Wytyczne dla projektowania i budowy linii optotelekomunikacyjnych",
                 "number": "Ie-108",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_108_2021_12.2021.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-108/Ie_108_2021_12.2021.pdf",
                 "wcag": false,
                 "from_date": "2021-12-13",
                 "to_date": "2023-03-01"
@@ -950,7 +966,7 @@
             {
                 "name": "Warunki techniczne odbioru transformatorów i dławików wyrównawczych typu REJ i ich odpowiedników",
                 "number": "Ie-110",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-110__WTO-REJ_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-110/Ie-110__WTO-REJ_.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -963,7 +979,7 @@
             {
                 "name": "Wymagania na systemy telewizji przemysłowej stosowane na przejazdach kolejowo - drogowych kategorii B",
                 "number": "Ie-111",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-111.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-111/Ie-111.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -976,7 +992,7 @@
             {
                 "name": "Wymagania na system łączności zapowiadawczej z wykorzystaniem sieci GSM",
                 "number": "Ie-112",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-112.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-112/Ie-112.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -989,7 +1005,7 @@
             {
                 "name": "Wymagania na system wymiany informacji pomiędzy pracownikami posterunków ruchu biorącymi udział w obsłudze przejazdu kolejowo-drogowego i pracownikiem obsługi przejazdu kolejowo-drogowego",
                 "number": "Ie-113",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-113.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-113/Ie-113.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -1002,7 +1018,7 @@
             {
                 "name": "Wymagania dla napędów zwrotnicowych stosowanych na sieci linii kolejowych zarządzanych przez PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-114",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-114_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-114/Ie-114_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2019-01-01",
                 "to_date": null
@@ -1010,7 +1026,7 @@
             {
                 "name": "Wymagania dla napędów zwrotnicowych stosowanych na sieci linii kolejowych zarządzanych przez PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-114",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-114.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-114/Ie-114.pdf",
                 "wcag": false,
                 "from_date": "2019-01-01",
                 "to_date": null
@@ -1023,7 +1039,7 @@
             {
                 "name": "Wymagania w zakresie dopuszczalnych poziomów i parametrów zakłóceń dla urządzeń kontroli niezajętości stosowanych na liniach kolejowych zarządzanych przez PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-115",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-115.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-115/Ie-115.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -1036,7 +1052,7 @@
             {
                 "name": "Wymagania na system teleinformatyczny do prowadzenia ruchu pociągów",
                 "number": "Ie-116",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-116_-_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-116/Ie-116_-_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-01-27",
                 "to_date": null
@@ -1044,7 +1060,7 @@
             {
                 "name": "Wymagania na system teleinformatyczny do prowadzenia ruchu pociągów",
                 "number": "Ie-116",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-116.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-116/Ie-116.pdf",
                 "wcag": false,
                 "from_date": "2025-01-27",
                 "to_date": null
@@ -1052,7 +1068,7 @@
             {
                 "name": "Wymagania na system teleinformatyczny do prowadzenia ruchu pociągów",
                 "number": "Ie-116",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Podglad/Ie/Ie-116_Wymagania_na_system_teleinformatyczny_do_prowadzenia_ruchu_pociag....pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-116/Ie-116_Wymagania_na_system_teleinformatyczny_do_prowadzenia_ruchu_pociag....pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-01-26"
@@ -1065,7 +1081,7 @@
             {
                 "name": "Wymagania techniczne dla sygnalizatorów stosowanych na liniach kolejowych oraz ich konstrukcji wsporczych",
                 "number": "Ie-117",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-117_WCAG_obowiazuje_od_20.05.2025_r..pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-117/Ie-117_WCAG_obowiazuje_od_20.05.2025_r..pdf",
                 "wcag": true,
                 "from_date": "2025-05-20",
                 "to_date": null
@@ -1073,7 +1089,7 @@
             {
                 "name": "Wymagania techniczne dla sygnalizatorów stosowanych na liniach kolejowych oraz ich konstrukcji wsporczych",
                 "number": "Ie-117",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-117_obowiazuje_od_20.05.2025_r..pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-117/Ie-117_obowiazuje_od_20.05.2025_r..pdf",
                 "wcag": false,
                 "from_date": "2025-05-20",
                 "to_date": null
@@ -1081,7 +1097,7 @@
             {
                 "name": "Wymagania techniczne dla sygnalizatorów stosowanych na liniach kolejowych oraz ich konstrukcji wsporczych",
                 "number": "Ie-117",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-117__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-117/Ie-117__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2020-09-27",
                 "to_date": "2025-05-19"
@@ -1089,7 +1105,7 @@
             {
                 "name": "Wymagania techniczne dla sygnalizatorów stosowanych na liniach kolejowych oraz ich konstrukcji wsporczych",
                 "number": "Ie-117",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-117_-_wchodzi_w_zycie_27.09.2020_r..pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-117/Ie-117_-_wchodzi_w_zycie_27.09.2020_r..pdf",
                 "wcag": false,
                 "from_date": "2020-09-27",
                 "to_date": "2025-05-19"
@@ -1097,7 +1113,7 @@
             {
                 "name": "Wymagania techniczne dla sygnalizatorów stosowanych na liniach kolejowych oraz ich konstrukcji wsporczych",
                 "number": "Ie-117",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-117_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-117/Ie-117_.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -1110,7 +1126,7 @@
             {
                 "name": "Wymagania na systemy telewizji użytkowej stosowane na przejazdach kolejowo-drogowych kategorii A i F, na przejściach obsługiwanych z odległości oraz na innych posterunkach związanych z prowadzeniem ruchu kolejowego",
                 "number": "Ie-118",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-118_obowiazuje_od_2025-08-07__uz_634_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-118/Ie-118_obowiazuje_od_2025-08-07__uz_634_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-08-07",
                 "to_date": null
@@ -1118,7 +1134,7 @@
             {
                 "name": "Wymagania na systemy telewizji użytkowej stosowane na przejazdach kolejowo-drogowych kategorii A i F, na przejściach obsługiwanych z odległości oraz na innych posterunkach związanych z prowadzeniem ruchu kolejowego",
                 "number": "Ie-118",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-118_obowiazuje_od_2025-08-07__uz_634_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-118/Ie-118_obowiazuje_od_2025-08-07__uz_634_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-08-07",
                 "to_date": null
@@ -1131,7 +1147,7 @@
             {
                 "name": "Wymagania na systemy zabezpieczenia ruchu na przejazdach kolejowo – drogowych i przejściach",
                 "number": "Ie-119",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-119_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-119/Ie-119_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2021-01-01",
                 "to_date": null
@@ -1139,7 +1155,7 @@
             {
                 "name": "Wymagania na systemy zabezpieczenia ruchu na przejazdach kolejowo-drogowych i przejściach",
                 "number": "Ie-119",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-119.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-119/Ie-119.pdf",
                 "wcag": false,
                 "from_date": "2021-01-01",
                 "to_date": null
@@ -1152,7 +1168,7 @@
             {
                 "name": "Wymagania techniczne dla zapewnienia ochrony przed przepięciami i od wyładowań atmosferycznych urządzeń sterowania ruchem kolejowym, łączności i dSAT",
                 "number": "Ie-120",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-120.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-120/Ie-120.pdf",
                 "wcag": false,
                 "from_date": "2018-02-01",
                 "to_date": null
@@ -1165,7 +1181,7 @@
             {
                 "name": "Wytyczne obsługi technicznej przekaźników stosowanych w urządzeniach sterowania ruchem kolejowym",
                 "number": "Ie-121",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-121_obowiazuja_od_2026-02-26__uz_136_2026__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-121/Wytyczne_Ie-121_obowiazuja_od_2026-02-26__uz_136_2026__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2026-02-26",
                 "to_date": null
@@ -1173,7 +1189,7 @@
             {
                 "name": "Wytyczne obsługi technicznej przekaźników stosowanych w urządzeniach sterowania ruchem kolejowym",
                 "number": "Ie-121",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wytyczne_Ie-121_obowiazuja_od_2026-02-26__uz_136_2026_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-121/Wytyczne_Ie-121_obowiazuja_od_2026-02-26__uz_136_2026_.pdf",
                 "wcag": false,
                 "from_date": "2026-02-26",
                 "to_date": null
@@ -1181,7 +1197,7 @@
             {
                 "name": "Wytyczne obsługi technicznej przekaźników stosowanych w urządzeniach sterowania ruchem kolejowym",
                 "number": "Ie-121",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-121_tekst_jednolity_26.01.2024_-_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-121/Ie-121_tekst_jednolity_26.01.2024_-_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2024-01-26",
                 "to_date": "2026-02-25"
@@ -1189,7 +1205,7 @@
             {
                 "name": "Wytyczne obsługi technicznej przekaźników stosowanych w urządzeniach sterowania ruchem kolejowym",
                 "number": "Ie-121",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-121_tekst_jednolity_26.01.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-121/Ie-121_tekst_jednolity_26.01.2024.pdf",
                 "wcag": false,
                 "from_date": "2024-01-26",
                 "to_date": "2026-02-25"
@@ -1197,7 +1213,7 @@
             {
                 "name": "Wytyczne obsługi technicznej przekaźników stosowanych w urządzeniach sterowania ruchem kolejowym",
                 "number": "Ie-121",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-121__2016.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-121/Ie-121__2016.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2024-01-25"
@@ -1210,7 +1226,7 @@
             {
                 "name": "Wymagania na budowę i integrację z siecią teletransmisyjną PKP Polskie Linie Kolejowe S.A. sieci transmisji danych systemów CSDIP, SMW, SPA",
                 "number": "Ie-122",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-122_wersja_jednolita_WCAG_obowiazuje_od_12.12.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-122/Ie-122_wersja_jednolita_WCAG_obowiazuje_od_12.12.2024.pdf",
                 "wcag": true,
                 "from_date": "2024-12-12",
                 "to_date": null
@@ -1218,7 +1234,7 @@
             {
                 "name": "Wymagania na budowę i integrację z siecią teletransmisyjną PKP Polskie Linie Kolejowe S.A. sieci transmisji danych systemów CSDIP, SMW, SPA",
                 "number": "Ie-122",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-122_wersja_jednolita_obowiazuje_od_12.12.2024.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-122/Ie-122_wersja_jednolita_obowiazuje_od_12.12.2024.pdf",
                 "wcag": false,
                 "from_date": "2024-12-12",
                 "to_date": null
@@ -1226,7 +1242,7 @@
             {
                 "name": "Wymagania na budowę i integrację z siecią teletransmisyjną PKP Polskie Linie Kolejowe S.A. sieci transmisji danych systemów CSDIP, SMW, SPA",
                 "number": "Ie-122",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-122_2023_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-122/Ie-122_2023_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2023-06-14",
                 "to_date": "2024-12-11"
@@ -1234,7 +1250,7 @@
             {
                 "name": "Wymagania na budowę i integrację z siecią teletransmisyjną PKP Polskie Linie Kolejowe S.A. sieci transmisji danych systemów CSDIP, SMW, SPA",
                 "number": "Ie-122",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-122_2023.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-122/Ie-122_2023.pdf",
                 "wcag": false,
                 "from_date": "2023-06-14",
                 "to_date": "2024-12-11"
@@ -1247,7 +1263,7 @@
             {
                 "name": "Wymagania dla układów nieżarowego źródła światła latarń sygnałowych sygnalizatorów kolejowych",
                 "number": "Ie-123",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-123_obowiazuje_od_2025-09-22__uz_786_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-123/Ie-123_obowiazuje_od_2025-09-22__uz_786_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-09-22",
                 "to_date": null
@@ -1255,7 +1271,7 @@
             {
                 "name": "Wymagania dla układów nieżarowego źródła światła latarń sygnałowych sygnalizatorów kolejowych",
                 "number": "Ie-123",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-123_obowiazuje_od_2025-09-22__uz_786_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-123/Ie-123_obowiazuje_od_2025-09-22__uz_786_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-09-22",
                 "to_date": null
@@ -1263,7 +1279,7 @@
             {
                 "name": "Wymagania dla układów nieżarowego źródła światła latarń sygnałowych sygnalizatorów kolejowych",
                 "number": "Ie-123",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-123_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-123/Ie-123_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2018-12-18",
                 "to_date": "2025-09-21"
@@ -1271,7 +1287,7 @@
             {
                 "name": "Wymagania dla układów nieżarowego źródła światła latarń sygnałowy",
                 "number": "Ie-123",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_123_Wymagania_dla_ukladow_niezarowego_zrodla_swiatla_latarn_sygnalowy....pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-123/Ie_123_Wymagania_dla_ukladow_niezarowego_zrodla_swiatla_latarn_sygnalowy....pdf",
                 "wcag": false,
                 "from_date": "2018-12-18",
                 "to_date": "2025-09-21"
@@ -1284,7 +1300,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-124_obowiazuje_od_2025-06-22__uz_396_25__-_cennik_od_2026-02-01_WCAG.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie-124_obowiazuje_od_2025-06-22__uz_396_25__-_cennik_od_2026-02-01_WCAG.zip",
                 "wcag": true,
                 "from_date": "2025-06-22",
                 "to_date": null
@@ -1292,7 +1308,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-124_obowiazuje_od_2025-06-22__uz_396_25__-_cennik_od_2026-02-01.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie-124_obowiazuje_od_2025-06-22__uz_396_25__-_cennik_od_2026-02-01.zip",
                 "wcag": false,
                 "from_date": "2025-06-22",
                 "to_date": null
@@ -1300,7 +1316,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/01._Ie-124_WCAG__od_22.06.2025.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/01._Ie-124_WCAG__od_22.06.2025.zip",
                 "wcag": true,
                 "from_date": "2025-06-22",
                 "to_date": null
@@ -1308,7 +1324,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/01._Ie-124__od_22.06.2025.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/01._Ie-124__od_22.06.2025.zip",
                 "wcag": false,
                 "from_date": "2025-06-22",
                 "to_date": null
@@ -1316,7 +1332,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Zasady_korzystania_z_ERTMS/30.01.2025/Regulamin_Ie-124__dokumenty_powiazane_1-5__wzory_umow_-_obowiazuje_od_31.08.2023_r.__cennik_od_01.02.2025.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Regulamin_Ie-124__dokumenty_powiazane_1-5__wzory_umow_-_obowiazuje_od_31.08.2023_r.__cennik_od_01.02.2025.zip",
                 "wcag": false,
                 "from_date": "2023-08-31",
                 "to_date": "2025-06-21"
@@ -1324,7 +1340,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Zasady_korzystania_z_ERTMS/31.01.2024/Regulamin_Ie-124__dokumenty_powiazane_1-5__wzory_umow_-_obowiazuje_od_31.08.2023_r.__cennik_od_01.02.2024_.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Regulamin_Ie-124__dokumenty_powiazane_1-5__wzory_umow_-_obowiazuje_od_31.08.2023_r.__cennik_od_01.02.2024_.zip",
                 "wcag": false,
                 "from_date": "2023-08-31",
                 "to_date": "2025-06-21"
@@ -1332,7 +1348,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Regulamin_Ie-124__dokumenty_powiazane_1-5__wzory_umow__obowiazuje_od_31.08.2023_r._.zip",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Regulamin_Ie-124__dokumenty_powiazane_1-5__wzory_umow__obowiazuje_od_31.08.2023_r._.zip",
                 "wcag": false,
                 "from_date": "2023-08-31",
                 "to_date": "2025-06-21"
@@ -1340,7 +1356,7 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_124_2021__WCAG_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie_124_2021__WCAG_.pdf",
                 "wcag": true,
                 "from_date": "2021-12-13",
                 "to_date": "2023-08-30"
@@ -1348,10 +1364,66 @@
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
                 "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_124_2021_..pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie_124_2021_..pdf",
                 "wcag": false,
                 "from_date": "2021-12-13",
                 "to_date": "2023-08-30"
+            },
+            {
+                "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
+                "number": "Ie-124",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie_124_2021_WCAG.pdf",
+                "wcag": true,
+                "from_date": "2021-12-10",
+                "to_date": "2021-12-13"
+            },
+            {
+                "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
+                "number": "Ie-124",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie_124_2021.pdf",
+                "wcag": false,
+                "from_date": "2021-12-10",
+                "to_date": "2021-12-13"
+            },
+            {
+                "name": "Ie-124 dokumenty powiązane 1-6",
+                "number": "Ie-124",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie_-_124_Dokumenty_powiazane_1-6.pdf",
+                "wcag": false,
+                "from_date": null,
+                "to_date": null
+            },
+            {
+                "name": "Ie-124 dokumenty powiązane 3, 4, 5 – wersje edytowalne",
+                "number": "Ie-124",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie_-_124_Dokumenty_powiazane_wersje_edytowalne.zip",
+                "wcag": false,
+                "from_date": null,
+                "to_date": null
+            },
+            {
+                "name": "Ie-124 Umowy Karty SIM – wersje edytowalne",
+                "number": "Ie-124",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie-124_Umowy_Karty_SIM_-_wersje_edytowalne.zip",
+                "wcag": false,
+                "from_date": null,
+                "to_date": null
+            },
+            {
+                "name": "Regulamin wykorzystywania systemu ERTMS/GSM-R, którego operatorem jest PKP Polskie Linie Kolejowe S.A. wraz z zasadami zarządzania kartami SIM używanymi w systemie ERTMS/GSM-R",
+                "number": "Ie-124",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie-124_WCAG.pdf",
+                "wcag": true,
+                "from_date": null,
+                "to_date": "2021-12-09"
+            },
+            {
+                "name": "Regulamin wykorzystywania systemu ERTMS/GSM-R, którego operatorem jest PKP Polskie Linie Kolejowe S.A. wraz z zasadami zarządzania kartami SIM używanymi w systemie ERTMS/GSM-R",
+                "number": "Ie-124",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-124/Ie_124_2019.pdf",
+                "wcag": false,
+                "from_date": null,
+                "to_date": "2021-12-09"
             },
             {
                 "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
@@ -1360,54 +1432,6 @@
                 "wcag": true,
                 "from_date": "2021-12-10",
                 "to_date": "2021-12-13"
-            },
-            {
-                "name": "Regulamin świadczenia usług telekomunikacyjnych oraz zasady zarządzania kartami SIM systemu GSM-R PKP Polskie Linie Kolejowe S.A.",
-                "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Zasady_korzystania_z_ERTMS/18.11.2021/Ie_124_2021.pdf",
-                "wcag": false,
-                "from_date": "2021-12-10",
-                "to_date": "2021-12-13"
-            },
-            {
-                "name": "",
-                "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Zasady_korzystania_z_ERTMS/18.11.2021/Ie_-_124_Dokumenty_powiazane_1-6.pdf",
-                "wcag": false,
-                "from_date": null,
-                "to_date": null
-            },
-            {
-                "name": "",
-                "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Zasady_korzystania_z_ERTMS/18.11.2021/Ie_-_124_Dokumenty_powiazane_wersje_edytowalne.zip",
-                "wcag": false,
-                "from_date": null,
-                "to_date": null
-            },
-            {
-                "name": "",
-                "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-124_Umowy_Karty_SIM_-_wersje_edytowalne.zip",
-                "wcag": false,
-                "from_date": null,
-                "to_date": null
-            },
-            {
-                "name": "Regulamin wykorzystywania systemu ERTMS/GSM-R, którego operatorem jest PKP Polskie Linie Kolejowe S.A. wraz z zasadami zarządzania kartami SIM używanymi w systemie ERTMS/GSM-R",
-                "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-124_WCAG.pdf",
-                "wcag": true,
-                "from_date": null,
-                "to_date": "2021-12-09"
-            },
-            {
-                "name": "Regulamin wykorzystywania systemu ERTMS/GSM-R, którego operatorem jest PKP Polskie Linie Kolejowe S.A. wraz z zasadami zarządzania kartami SIM używanymi w systemie ERTMS/GSM-R",
-                "number": "Ie-124",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_124_2019.pdf",
-                "wcag": false,
-                "from_date": null,
-                "to_date": "2021-12-09"
             }
         ]
     },
@@ -1417,7 +1441,7 @@
             {
                 "name": "Regulamin wydawania kluczy kryptograficznych do urządzeń ERTMS/ETCS poziomu 2",
                 "number": "Ie-125",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-125_obowiazuje_od_2025-08-13__uz_658_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-125/Ie-125_obowiazuje_od_2025-08-13__uz_658_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-08-13",
                 "to_date": null
@@ -1425,7 +1449,7 @@
             {
                 "name": "Regulamin wydawania kluczy kryptograficznych do urządzeń ERTMS/ETCS poziomu 2",
                 "number": "Ie-125",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-125_obowiazuje_od_2025-08-13__uz_658_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-125/Ie-125_obowiazuje_od_2025-08-13__uz_658_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-08-13",
                 "to_date": null
@@ -1433,7 +1457,7 @@
             {
                 "name": "Regulamin wydawania kluczy kryptograficznych do urządzeń ERTMS/ETCS poziomu 2",
                 "number": "Ie-125",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-125_WCAG_od_09.03.2021.PDF",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-125/Ie-125_WCAG_od_09.03.2021.pdf",
                 "wcag": true,
                 "from_date": "2021-03-09",
                 "to_date": "2025-08-12"
@@ -1441,8 +1465,16 @@
             {
                 "name": "Regulamin wydawania kluczy kryptograficznych do urządzeń ERTMS/ETCS poziomu 2",
                 "number": "Ie-125",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-125_znowelizowana_od_09.03.2021.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-125/Ie-125_znowelizowana_od_09.03.2021.pdf",
                 "wcag": false,
+                "from_date": "2021-03-09",
+                "to_date": "2025-08-12"
+            },
+            {
+                "name": "Regulamin wydawania kluczy kryptograficznych do urządzeń ERTMS/ETCS poziomu 2",
+                "number": "Ie-125",
+                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-125_WCAG_od_09.03.2021.PDF",
+                "wcag": true,
                 "from_date": "2021-03-09",
                 "to_date": "2025-08-12"
             }
@@ -1454,7 +1486,7 @@
             {
                 "name": "Procedura przeprowadzania kontroli zgodności systemu ETCS (ESC)",
                 "number": "Ie-128",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-128-WCAG_obowiazuje_od_2025-11-30__uz_880_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-128/Ie-128-WCAG_obowiazuje_od_2025-11-30__uz_880_25_.pdf",
                 "wcag": true,
                 "from_date": "2025-11-30",
                 "to_date": null
@@ -1462,7 +1494,7 @@
             {
                 "name": "Procedura przeprowadzania kontroli zgodności systemu ETCS (ESC)",
                 "number": "Ie-128",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-128_obowiazuje_od_2025-11-30__uz_880_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-128/Ie-128_obowiazuje_od_2025-11-30__uz_880_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-11-30",
                 "to_date": null
@@ -1470,7 +1502,7 @@
             {
                 "name": "Procedura przeprowadzania kontroli kompatybilności systemu ETCS (ESC)",
                 "number": "Ie-128",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Procedura__ESC__Ie-128__WCAG.PDF",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-128/Procedura__ESC__Ie-128__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2022-10-19",
                 "to_date": "2025-11-29"
@@ -1478,8 +1510,16 @@
             {
                 "name": "Procedura przeprowadzania kontroli kompatybilności systemu ETCS (ESC)",
                 "number": "Ie-128",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Procedura__ESC__Ie-128.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-128/Procedura__ESC__Ie-128.pdf",
                 "wcag": false,
+                "from_date": "2022-10-19",
+                "to_date": "2025-11-29"
+            },
+            {
+                "name": "Procedura przeprowadzania kontroli kompatybilności systemu ETCS (ESC)",
+                "number": "Ie-128",
+                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Procedura__ESC__Ie-128__WCAG.PDF",
+                "wcag": true,
                 "from_date": "2022-10-19",
                 "to_date": "2025-11-29"
             }
@@ -1491,7 +1531,7 @@
             {
                 "name": "Procedura przeprowadzania kontroli zgodności systemu radiowego GSM-R (RSC)",
                 "number": "Ie-129",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-129_obowiazuje_od_2025-04-09__uz_271_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-129/Ie-129_obowiazuje_od_2025-04-09__uz_271_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-04-09",
                 "to_date": null
@@ -1499,10 +1539,42 @@
             {
                 "name": "Procedura przeprowadzania kontroli zgodności systemu radiowego GSM-R (RSC)",
                 "number": "Ie-129",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-129_obowiazuje_od_2025-04-09__uz_271_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-129/Ie-129_obowiazuje_od_2025-04-09__uz_271_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-04-09",
                 "to_date": null
+            },
+            {
+                "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
+                "number": "Ie-129",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-129/Procedura_Ie-129_WCAG.pdf",
+                "wcag": true,
+                "from_date": "2022-10-19",
+                "to_date": "2025-04-08"
+            },
+            {
+                "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
+                "number": "Ie-129",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-129/Procedura_Ie-129.pdf",
+                "wcag": false,
+                "from_date": "2022-10-19",
+                "to_date": "2025-04-08"
+            },
+            {
+                "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
+                "number": "Ie-129",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-129/Ie_129_2021_WCAG_12.2021.pdf",
+                "wcag": true,
+                "from_date": "2021-12-13",
+                "to_date": "2022-10-18"
+            },
+            {
+                "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
+                "number": "Ie-129",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-129/Ie-129_2021_12.2021.pdf",
+                "wcag": false,
+                "from_date": "2021-12-13",
+                "to_date": "2022-10-18"
             },
             {
                 "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
@@ -1511,30 +1583,6 @@
                 "wcag": true,
                 "from_date": "2022-10-19",
                 "to_date": "2025-04-08"
-            },
-            {
-                "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
-                "number": "Ie-129",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Procedura_Ie-129.pdf",
-                "wcag": false,
-                "from_date": "2022-10-19",
-                "to_date": "2025-04-08"
-            },
-            {
-                "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
-                "number": "Ie-129",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie_129_2021_WCAG_12.2021.pdf",
-                "wcag": true,
-                "from_date": "2021-12-13",
-                "to_date": "2022-10-18"
-            },
-            {
-                "name": "Procedura przeprowadzania testów kompatybilności systemu radiowego GSM-R (RSC)",
-                "number": "Ie-129",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-129_2021_12.2021.pdf",
-                "wcag": false,
-                "from_date": "2021-12-13",
-                "to_date": "2022-10-18"
             }
         ]
     },
@@ -1544,7 +1592,7 @@
             {
                 "name": "Wytyczne implementacji i zasady realizacji wspomaganego sygnału zastępczego (WSz)",
                 "number": "Ie-130",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-130_2025_WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-130/Ie-130_2025_WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-02-19",
                 "to_date": null
@@ -1552,7 +1600,7 @@
             {
                 "name": "Wytyczne implementacji i zasady realizacji wspomaganego sygnału zastępczego (WSz)",
                 "number": "Ie-130",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-130_2025.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-130/Ie-130_2025.pdf",
                 "wcag": false,
                 "from_date": "2025-02-19",
                 "to_date": null
@@ -1565,7 +1613,7 @@
             {
                 "name": "Wymagania na realizację ochrony bocznej w stacyjnych komputerowych systemach sterowania ruchem kolejowym",
                 "number": "Ie-133",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-133_obowiazuje_od_2025-06-05__uz_447_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-133/Ie-133_obowiazuje_od_2025-06-05__uz_447_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-06-05",
                 "to_date": null
@@ -1573,7 +1621,7 @@
             {
                 "name": "Wymagania na realizację ochrony bocznej w stacyjnych komputerowych systemach sterowania ruchem kolejowym",
                 "number": "Ie-133",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-133_obowiazuje_od_2025-06-05__uz_447_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-133/Ie-133_obowiazuje_od_2025-06-05__uz_447_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-06-05",
                 "to_date": null
@@ -1586,7 +1634,7 @@
             {
                 "name": "Wymagania dla odcinków zbliżania w komputerowych stacyjnych systemach SRK",
                 "number": "Ie-135",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-135_obowiazuje_od_2025-06-05__uz_448_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-135/Ie-135_obowiazuje_od_2025-06-05__uz_448_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-06-05",
                 "to_date": null
@@ -1594,7 +1642,7 @@
             {
                 "name": "Wymagania dla odcinków zbliżania w komputerowych stacyjnych systemach SRK",
                 "number": "Ie-135",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-135_obowiazuje_od_2025-06-05__uz_448_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-135/Ie-135_obowiazuje_od_2025-06-05__uz_448_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-06-05",
                 "to_date": null
@@ -1607,7 +1655,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne na system sterowania hamulców torowych",
                 "number": "Ie-160",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-160_obowiazuje_od_2025-10-02__uz_811_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-160/Ie-160_obowiazuje_od_2025-10-02__uz_811_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-10-02",
                 "to_date": null
@@ -1615,7 +1663,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne na system sterowania hamulców torowych",
                 "number": "Ie-160",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-160_obowiazuje_od_2025-10-02__uz_811_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-160/Ie-160_obowiazuje_od_2025-10-02__uz_811_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-10-02",
                 "to_date": null
@@ -1623,7 +1671,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne na system sterowania hamulców torowych",
                 "number": "Ie-160",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-160.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-160/Ie-160.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-10-01"
@@ -1636,7 +1684,7 @@
             {
                 "name": "Wymagania na rejestrator zdarzeń techniczno-ruchowych dla systemu i podsystemów automatycznego sterowania rozrządzaniem na górkach rozrządowych",
                 "number": "Ie-166",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-166_obowiazuje_od_2025-07-31__uz_607_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-166/Ie-166_obowiazuje_od_2025-07-31__uz_607_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -1644,7 +1692,7 @@
             {
                 "name": "Wymagania na rejestrator zdarzeń techniczno-ruchowych dla systemu i podsystemów automatycznego sterowania rozrządzaniem na górkach rozrządowych",
                 "number": "Ie-166",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-166_obowiazuje_od_2025-07-31__uz_607_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-166/Ie-166_obowiazuje_od_2025-07-31__uz_607_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -1652,7 +1700,7 @@
             {
                 "name": "Wymagania na rejestrator zdarzeń techniczno-ruchowych dla systemu i podsystemów automatycznego sterowania rozrządzaniem na górkach rozrządowych",
                 "number": "Ie-166",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wymagania_na_rejestrator_zdarzen_techniczno_-_ruchowych_dla_systemu_i_podsystemow_automatycznego_sterowania_rozrzadzaniem_na_gorkach_rozrzadowych_Ie-166.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-166/Wymagania_na_rejestrator_zdarzen_techniczno_-_ruchowych_dla_systemu_i_podsystemow_automatycznego_sterowania_rozrzadzaniem_na_gorkach_rozrzadowych_Ie-166.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-07-30"
@@ -1665,7 +1713,7 @@
             {
                 "name": "Wymagania funkcjonalne na układ sterująco-kontrolny tarczy rozrządowej",
                 "number": "Ie-167",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-167_obowiazuje_od_2025-07-31__uz_609_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-167/Ie-167_obowiazuje_od_2025-07-31__uz_609_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -1673,7 +1721,7 @@
             {
                 "name": "Wymagania funkcjonalne na układ sterująco-kontrolny tarczy rozrządowej",
                 "number": "Ie-167",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-167_obowiazuje_od_2025-07-31__uz_609_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-167/Ie-167_obowiazuje_od_2025-07-31__uz_609_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -1681,7 +1729,7 @@
             {
                 "name": "Wymagania funkcjonalne na układ sterująco kontrolny tarczy rozrządowej",
                 "number": "Ie-167",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wymagania_funkcjonalne_na_uklad_sterujaco_kontrolny_tarczy_rozrzadowej_Ie-167.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-167/Wymagania_funkcjonalne_na_uklad_sterujaco_kontrolny_tarczy_rozrzadowej_Ie-167.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-07-30"
@@ -1694,7 +1742,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne na układ sterowania lokomotywą rozrządową (manewrową)",
                 "number": "Ie-168",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-168_obowiazuje_od_2025-11-21__uz_917_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-168/Ie-168_obowiazuje_od_2025-11-21__uz_917_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-11-21",
                 "to_date": null
@@ -1702,7 +1750,7 @@
             {
                 "name": "Wytyczne techniczno-eksploatacyjne na układ sterowania lokomotywą rozrządową (manewrową)",
                 "number": "Ie-168",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-168_obowiazuje_od_2025-11-21__uz_917_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-168/Ie-168_obowiazuje_od_2025-11-21__uz_917_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-11-21",
                 "to_date": null
@@ -1715,7 +1763,7 @@
             {
                 "name": "Wytyczne w zakresie sposobu prezentacji stanu urządzeń automatycznego sterowania rozrządzaniem na monitorach ekranowych stanowiska operatorskiego",
                 "number": "Ie-170",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-170.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-170/Ie-170.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": null
@@ -1728,7 +1776,7 @@
             {
                 "name": "Wymagania na stanowisko utrzymania i diagnostyki urządzeń asr na górkach rozrządowych",
                 "number": "Ie-171",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-171_obowiazuje_od_2025-07-31__uz_608_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-171/Ie-171_obowiazuje_od_2025-07-31__uz_608_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -1736,7 +1784,7 @@
             {
                 "name": "Wymagania na stanowisko utrzymania i diagnostyki urządzeń asr na górkach rozrządowych",
                 "number": "Ie-171",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-171_obowiazuje_od_2025-07-31__uz_608_25_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-171/Ie-171_obowiazuje_od_2025-07-31__uz_608_25_.pdf",
                 "wcag": false,
                 "from_date": "2025-07-31",
                 "to_date": null
@@ -1744,7 +1792,7 @@
             {
                 "name": "Wymagania na stanowisko utrzymania i diagnostyki urządzeń asr na górkach rozrządowych sieci linii kolejowych zarządzanych przez PKP PLK S.A.",
                 "number": "Ie-171",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Wymagania_na_stanowisko_utrzymania_diagnostyki_asr_na_gorkach_rozrzadowych_sieci_linii_kolejowych__zarzadzanych_przez_PKP_Polskie_Linie_Kolejowe_S.A._Ie-171.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-171/Wymagania_na_stanowisko_utrzymania_diagnostyki_asr_na_gorkach_rozrzadowych_sieci_linii_kolejowych__zarzadzanych_przez_PKP_Polskie_Linie_Kolejowe_S.A._Ie-171.pdf",
                 "wcag": false,
                 "from_date": null,
                 "to_date": "2025-07-30"
@@ -1757,7 +1805,7 @@
             {
                 "name": "Procedura zmiany wartości progów temperatury hamulców dla wybranych pojazdów kolejowych",
                 "number": "Ie-301",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-301_obowiazjue_od_2025-05-31__uz_322_25__WCAG.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-301/Ie-301_obowiazjue_od_2025-05-31__uz_322_25__WCAG.pdf",
                 "wcag": true,
                 "from_date": "2025-05-31",
                 "to_date": null
@@ -1765,9 +1813,32 @@
             {
                 "name": "Procedura zmiany wartości progów temperatury hamulców dla wybranych pojazdów kolejowych",
                 "number": "Ie-301",
-                "resource_url": "/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ie/Ie-301_obowiazjue_od_2025-05-31__uz_322_2025_.pdf",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-301/Ie-301_obowiazjue_od_2025-05-31__uz_322_2025_.pdf",
                 "wcag": false,
                 "from_date": "2025-05-31",
+                "to_date": null
+            }
+        ]
+    },
+    {
+        "number": "Ie-134",
+        "versions": [
+            {
+                "name": "Wymagania dla kart przebiegów w stacyjnych systemach SRK",
+                "number": "Ie-134",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-134/Ie-134_uz_774_26_obowi%C4%85zuje_od_2027.07.01_WCAG.pdf",
+                "wcag": true,
+                "found_date": "2026-12-14",
+                "from_date": "2027-07-01",
+                "to_date": null
+            },
+            {
+                "name": "Wymagania dla kart przebiegów w stacyjnych systemach SRK",
+                "number": "Ie-134",
+                "resource_url": "/fileadmin/Menu/Nasze_otoczenie/Akty_prawne/Instrukcje/Ie/Ie-134/Ie-134_uz_774_26_obowi%C4%85zuje_od_2027.07.01.pdf",
+                "wcag": false,
+                "found_date": "2026-12-14",
+                "from_date": "2027-07-01",
                 "to_date": null
             }
         ]
